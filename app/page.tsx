@@ -4,6 +4,7 @@ import { Audience } from '@/components/audience'
 import { Categories } from '@/components/categories'
 import { HowItWorks } from '@/components/how-it-works'
 import { Features } from '@/components/features'
+import { Roadmap } from '@/components/roadmap'
 import { Safety } from '@/components/safety'
 import { Faq } from '@/components/faq'
 import { FinalCta } from '@/components/final-cta'
@@ -19,6 +20,7 @@ export default function Page() {
         <Categories />
         <HowItWorks />
         <Features />
+        <Roadmap />
         <Safety />
         <Faq />
         <FinalCta />

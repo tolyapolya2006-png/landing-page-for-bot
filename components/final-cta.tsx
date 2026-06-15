@@ -17,7 +17,7 @@ export function FinalCta() {
             <div className="relative mx-auto max-w-2xl">
               <span className="inline-flex items-center gap-2 rounded-full bg-primary-foreground/15 px-3.5 py-1.5 text-xs font-medium text-primary-foreground">
                 <Send className="size-3.5" />
-                Campus Market в Telegram
+                Stud Me в Telegram
               </span>
               <h2 className="mt-5 text-balance text-3xl font-semibold tracking-tight text-primary-foreground sm:text-4xl">
                 Запусти бота и найди нужного человека за пару минут

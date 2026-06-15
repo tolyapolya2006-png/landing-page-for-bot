@@ -14,9 +14,9 @@ export function Categories() {
     <section id="categories" className="scroll-mt-24 px-4 py-16 lg:py-24">
       <div className="mx-auto max-w-6xl">
         <SectionHeading
-          eyebrow="Категории"
-          title="Помощь в шести направлениях студенческой жизни"
-          description="Выбери категорию, чтобы публиковать объявления и находить именно то, что тебе нужно."
+          eyebrow="Направления"
+          title="Найди помощь или подработку в том, что актуально студентам"
+          description="От учебных задач и презентаций до дизайна, кода, карьеры и стартап-проектов — выбирай направление и находи подходящих людей быстрее."
         />
 
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -33,7 +33,7 @@ export function Categories() {
                   <h3 className="mt-5 text-lg font-semibold text-foreground">
                     {c.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
                     {c.description}
                   </p>
                 </article>

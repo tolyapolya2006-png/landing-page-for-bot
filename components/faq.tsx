@@ -16,7 +16,7 @@ export function Faq() {
         <SectionHeading
           eyebrow="FAQ"
           title="Частые вопросы"
-          description="Собрали самое важное о том, как устроен Campus Market."
+          description="Собрали самое важное о том, как устроен Stud Me."
         />
 
         <Reveal className="mt-12">
@@ -34,7 +34,7 @@ export function Faq() {
                     aria-expanded={isOpen}
                     className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
                   >
-                    <span className="text-sm font-semibold text-foreground sm:text-base">
+                    <span className="text-base font-semibold text-foreground sm:text-[17px]">
                       {faq.question}
                     </span>
                     <span
@@ -55,7 +55,7 @@ export function Faq() {
                     )}
                   >
                     <div className="overflow-hidden">
-                      <p className="px-5 pb-5 text-sm leading-relaxed text-muted-foreground">
+                      <p className="px-5 pb-5 text-[15px] leading-relaxed text-muted-foreground sm:text-base">
                         {faq.answer}
                       </p>
                     </div>

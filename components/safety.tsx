@@ -2,10 +2,11 @@ import { ShieldCheck, Check, X } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 
 const allowed = [
-  'Консультации и объяснения тем',
-  'Помощь с кодом и дизайном',
-  'Презентации и оформление',
-  'Совместная работа над проектами',
+  'Помощь в подготовке к экзаменам и зачётам',
+  'Репетиторство и объяснение сложных тем',
+  'Оформление и дизайн презентаций',
+  'Помощь с кодом, дизайном и проектами',
+  'Совместная работа над учебными, карьерными и стартап-задачами',
 ]
 
 const forbidden = [
@@ -38,10 +39,11 @@ export function Safety() {
             </div>
 
             <p className="relative mt-6 max-w-3xl text-pretty text-base leading-relaxed text-muted-foreground">
-              Мы не поддерживаем академическое мошенничество: сдачу экзаменов за
+              Stud Me создан для консультаций, объяснений, совместной
+              работы, дизайна, кода, презентаций и проектных задач. Мы не
+              поддерживаем академическое мошенничество: сдачу экзаменов за
               другого человека, плагиат и покупку готовых работ для выдачи за
-              свои. Платформа создана для честной помощи, консультаций,
-              объяснений, дизайна, кода, презентаций и совместной работы.
+              свои.
             </p>
 
             <div className="relative mt-8 grid gap-5 sm:grid-cols-2">
@@ -52,11 +54,11 @@ export function Safety() {
                   </span>
                   Что приветствуется
                 </h3>
-                <ul className="mt-4 space-y-2.5">
+                  <ul className="mt-4 space-y-2.5">
                   {allowed.map((item) => (
                     <li
                       key={item}
-                      className="flex items-start gap-2.5 text-sm text-muted-foreground"
+                      className="flex items-start gap-2.5 text-[15px] leading-relaxed text-muted-foreground"
                     >
                       <Check className="mt-0.5 size-4 shrink-0 text-earn-foreground" />
                       {item}
@@ -72,11 +74,11 @@ export function Safety() {
                   </span>
                   Что запрещено
                 </h3>
-                <ul className="mt-4 space-y-2.5">
+                  <ul className="mt-4 space-y-2.5">
                   {forbidden.map((item) => (
                     <li
                       key={item}
-                      className="flex items-start gap-2.5 text-sm text-muted-foreground"
+                      className="flex items-start gap-2.5 text-[15px] leading-relaxed text-muted-foreground"
                     >
                       <X className="mt-0.5 size-4 shrink-0 text-destructive" />
                       {item}
