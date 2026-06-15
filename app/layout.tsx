@@ -1,4 +1,3 @@
-import { Analytics } from '@vercel/analytics/next'
 import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import './globals.css'
@@ -10,26 +9,15 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Campus Market — Студенческий маркетплейс в Telegram',
+  title: 'Stud Me — Студенческий маркетплейс в Telegram',
   description:
-    'Находи помощь с учебой, дизайном, кодом, карьерой и стартап-задачами — или зарабатывай на своих навыках, помогая другим студентам. Всё внутри Telegram.',
+    'Stud Me помогает находить помощь с учебными, карьерными и проектными задачами или зарабатывать на своих навыках. Всё внутри Telegram.',
   generator: 'v0.app',
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    icon: {
+      url: '/stud-me-logo.png',
+      type: 'image/png',
+    },
   },
 }
 
@@ -43,10 +31,7 @@ export default function RootLayout({
       lang="ru"
       className={`${geistSans.variable} ${geistMono.variable} bg-background`}
     >
-      <body className="font-sans antialiased">
-        {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
-      </body>
+      <body className="font-sans antialiased">{children}</body>
     </html>
   )
 }

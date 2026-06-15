@@ -66,7 +66,7 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-border pt-6 sm:flex-row sm:items-center">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Campus Market. Все права защищены.
+            © {new Date().getFullYear()} Stud Me. Все права защищены.
           </p>
           <p className="text-sm text-muted-foreground">
             Сделано для честной студенческой взаимопомощи.

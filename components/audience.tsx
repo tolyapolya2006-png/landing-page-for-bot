@@ -8,11 +8,13 @@ const audiences = [
     icon: ShoppingBag,
     accent: 'primary' as const,
     description:
-      'Опубликуй задачу и быстро найди студента, который поможет — честно, по делу и без переплат.',
+      'Опубликуй задачу или найди подходящую услугу от другого студента. Опиши, что нужно сделать, выбери категорию и договорись напрямую в Telegram.',
     points: [
-      'Публикуй запросы в любой категории',
+      'Публикуй запросы в разных категориях',
       'Получай отклики от подходящих исполнителей',
-      'Сравнивай условия и выбирай сам',
+      'Самостоятельно определяй задачу, сроки и условия',
+      'Указывай бюджет или выбирай договорную цену',
+      'Сравнивай исполнителей и их предложения',
       'Общайся напрямую в Telegram',
     ],
   },
@@ -21,12 +23,14 @@ const audiences = [
     icon: Wallet,
     accent: 'earn' as const,
     description:
-      'Зарабатывай на своих навыках: предлагай услуги или откликайся на задачи других студентов.',
+      'Зарабатывай на своих навыках: публикуй услуги, откликайся на запросы и находи задачи, которые тебе действительно подходят.',
     points: [
-      'Публикуй свои услуги и портфолио',
-      'Откликайся на интересные задачи',
-      'Сам решаешь, сколько брать за работу',
+      'Публикуй свои услуги и навыки',
+      'Откликайся на интересные запросы',
+      'Сам решай, сколько брать за работу',
+      'Подстраивайся под задачи и бюджет заказчика',
       'Получай контакт заказчика после отклика',
+      'Начни зарабатывать на том, что умеешь делать лучше всего',
     ],
   },
 ]
@@ -38,7 +42,7 @@ export function Audience() {
         <SectionHeading
           eyebrow="Две роли"
           title="Одна платформа — для тех, кому нужна помощь, и тех, кто помогает"
-          description="Заказчики находят исполнителей, исполнители находят задачи. Переключайся между ролями в любой момент."
+          description="Заказчики находят исполнителей под свои задачи, а исполнители получают понятный способ находить подработку среди студентов."
         />
 
         <div className="mt-12 grid gap-6 md:grid-cols-2">
@@ -59,12 +63,12 @@ export function Audience() {
                   <h3 className="relative mt-5 text-xl font-semibold text-foreground">
                     {a.role}
                   </h3>
-                  <p className="relative mt-2 text-sm leading-relaxed text-muted-foreground">
+                  <p className="relative mt-2 text-[15px] leading-relaxed text-muted-foreground">
                     {a.description}
                   </p>
                   <ul className="relative mt-6 space-y-3">
                     {a.points.map((p) => (
-                      <li key={p} className="flex items-start gap-3 text-sm text-foreground">
+                      <li key={p} className="flex items-start gap-3 text-[15px] text-foreground">
                         <span
                           className={`mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full ${isEarn ? 'bg-earn/20 text-earn-foreground' : 'bg-primary/10 text-primary'}`}
                         >

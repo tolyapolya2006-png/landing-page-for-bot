@@ -1,14 +1,24 @@
-import { Send } from 'lucide-react'
+import Image from 'next/image'
 import { cn } from '@/lib/utils'
+
+export function LogoMark({ className }: { className?: string }) {
+  return (
+    <Image
+      src="/stud-me-logo.png"
+      alt=""
+      width={256}
+      height={256}
+      className={cn('shrink-0 mix-blend-multiply', className)}
+    />
+  )
+}
 
 export function Logo({ className }: { className?: string }) {
   return (
     <div className={cn('flex items-center gap-2.5', className)}>
-      <span className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm shadow-primary/30">
-        <Send className="size-4.5" strokeWidth={2.5} />
-      </span>
-      <span className="text-lg font-semibold tracking-tight text-foreground">
-        Campus Market
+      <LogoMark className="size-9" />
+      <span className="text-lg font-bold tracking-tight text-foreground">
+        Stud Me
       </span>
     </div>
   )

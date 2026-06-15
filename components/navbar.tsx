@@ -9,6 +9,7 @@ import { cn } from '@/lib/utils'
 const links = [
   { label: 'Как работает', href: '#how' },
   { label: 'Категории', href: '#categories' },
+  { label: 'Roadmap', href: '#roadmap' },
   { label: 'Правила', href: '#rules' },
   { label: 'FAQ', href: '#faq' },
 ]
@@ -34,7 +35,7 @@ export function Navbar() {
             : 'border-transparent bg-transparent',
         )}
       >
-        <a href="#top" aria-label="Campus Market — на главную">
+        <a href="#top" aria-label="Stud Me — на главную">
           <Logo />
         </a>
 

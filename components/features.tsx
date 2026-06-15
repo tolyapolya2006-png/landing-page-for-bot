@@ -9,7 +9,7 @@ export function Features() {
         <SectionHeading
           eyebrow="Возможности"
           title="Всё, что нужно для безопасного обмена помощью"
-          description="Продуманные функции, которые делают маркетплейс удобным, честным и спокойным."
+          description="Продуманные функции помогают студентам быстро находить друг друга, сохранять приватность и договариваться о задачах в привычном формате."
         />
 
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -21,10 +21,10 @@ export function Features() {
                   <span className="flex size-11 items-center justify-center rounded-2xl bg-primary/10 text-primary transition-transform duration-300 group-hover:scale-110">
                     <Icon className="size-5" />
                   </span>
-                  <h3 className="mt-5 text-base font-semibold text-foreground">
+                  <h3 className="mt-5 text-[17px] font-semibold text-foreground">
                     {f.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
                     {f.description}
                   </p>
                 </article>
